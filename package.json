@@ -1,4 +1,22 @@
 {
+  "name": "react-js",
+  "version": "1.0.0",
+  "description": "A starter React application demonstrating modern development practices.",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo \"Start script not configured. Please add a development server command (e.g., react-scripts start or vite)\"",
+    "build": "echo \"Build script not configured. Please add a bundler command (e.g., react-scripts build or vite build)\"",
+    "test": "echo \"No test suite configured. Add tests and replace this script with your test runner (e.g., jest)\"",
+    "lint": "echo \"Lint script not configured. Install ESLint and add a lint command.\"",
+    "format": "echo \"Format script not configured. Install Prettier and add a format command.\""
+  },
+  "keywords": [
+    "react",
+    "starter",
+    "template"
+  ],
+  "author": "Your Name <you@example.com>",
+  "license": "MIT",
   "dependencies": {
     "@reduxjs/toolkit": "^2.8.2",
     "bootstrap": "^5.3.7",
